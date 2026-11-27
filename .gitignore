@@ -1,0 +1,108 @@
+#arquivo para ignorar arquivos e pastas do git
+
+# Ignorar arquivos de log
+*.log
+*/logs/
+
+# Ignorar arquivos temporários
+*.tmp
+*/temp/
+
+# Ignorar arquivos de cache
+*.cache
+*/cache/
+
+# Ignorar arquivos de configuração local
+*.local 
+*/local/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Distribuicao e pacotes
+build/
+dist/
+downloads/
+egg-info/
+.eggs/
+*.egg
+wheels/
+
+# Instaladores e gerenciadores de pacotes (cache)
+pip-wheel-metadata/
+.Python
+
+# Django
+# Banco de dados local (SQLite)
+db.sqlite3
+db.sqlite3-journal
+
+# Arquivos gerados pelo collectstatic
+/staticfiles/
+
+# Uploads feitos pelos usuarios (fotos de perfil, imagens de posts etc.)
+/media/
+
+# Logs locais
+*.log
+
+# Arquivos de configuracao local / segredos
+.env
+.env.*
+!.env.example
+
+# Chaves e certificados privados
+*.pem
+*.key
+
+
+# Testes e qualidade de codigo
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+
+# Ferramentas e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Ambientes virtuais
+venv/
+env/
+ENV/
+
+# Arquivos Python compilados
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Banco de dados local (geralmente não vai para o GitHub)
+db.sqlite3
+
+# Arquivos de configurações locais / Segredos
+*.log
+local_settings.py
+.env
+
+# Arquivos do VS Code / IDEs
+.vscode/
+.idea/
