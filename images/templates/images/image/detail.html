@@ -13,6 +13,10 @@
           <span class="total">{{ total_likes }}</span>
           {{ total_likes }} like{{ total_likes|pluralize }}
         </span>
+        <span class="count">
+          {{ total_views }} view{{ total_views|pluralize }}
+        </span>
+        <br />
         <a href="#" data-id="{{ image.id }}" data-action="{% if request.user in users_like %}un{% endif %}like" class="like button">
           {% if request.user not in users_like %}
             Like
@@ -27,8 +31,7 @@
       {% for user in image.users_like.all %}
         <div>
           {% if user.profile.photo %}
-            <img 
-src="{{ user.profile.photo.url }}">
+            <img src="{{ user.profile.photo.url }}">
           {% endif %}
           <p>{{ user.first_name }}</p>
         </div>
